@@ -10,27 +10,27 @@ TH = {
  "dark":  dict(panel="#111a21", bar="#17222b", line="#2a3641", ink="#ece7db", txt="#c3cbd1", mute="#8a95a0", amber="#f0a93a", green="#3fb950", gray="#5b6872", shine="#ffffff", shine_o=".10", blue="#3a6ea5"),
  "light": dict(panel="#f8faf9", bar="#edf1ef", line="#cdd8d3", ink="#1b2227", txt="#3b4750", mute="#5b6872", amber="#b9690b", green="#1a7f37", gray="#9aa7a1", shine="#b9690b", shine_o=".14", blue="#3a6ea5"),
 }
-LABEL = {"electron": "Electron", "react": "React", "ts": "TypeScript", "tailwind": "Tailwind CSS", "next": "Next.js", "three": "Three.js", "nodejs": "Node.js", "rust": "Rust"}
+LABEL = {"electron": "Electron", "react": "React", "ts": "TypeScript", "tailwind": "Tailwind CSS", "next": "Next.js", "three": "Three.js", "nodejs": "Node.js", "rust": "Rust", "postgres": "PostgreSQL"}
 
 CARDS = [
- dict(id="sakana", slug="sakana-desktop", name="Sakana Desktop", featured=True, big="electron",
-      desc="Clon de escritorio de Sakana AI Chat con una capa de proveedores de IA agnóstica.",
-      tech=["electron", "react", "ts", "tailwind"], pushed="02 oct", fresh=True),
+ dict(id="rust-sonar", slug="rust-sonar", name="Rust Sonar", featured=True, big="rust",
+      desc="Mezclador de audio por canales para Windows. En segundo plano usa 4,8 MB de RAM; SteelSeries GG, 275 MB en la misma PC.",
+      tech=["rust", "·Flutter", "·Windows"], pushed="28 nov", fresh=True),
  dict(id="mirra", slug="mirra-remote", name="Mirra", featured=True, big="electron",
       desc="Mirá y controlá tu PC con Windows desde el navegador del celular, por WiFi y con WebRTC. Sin cuentas y sin nube.",
       tech=["electron", "ts", "nodejs", "·WebRTC"], pushed="12 oct", fresh=True),
- dict(id="reversefolio", slug="reversefolio", name="ReverseFolio", featured=False,
-      desc="Plataforma y widget para portfolios de devs: un árbol RPG de puntos ciegos y bugs, con embeds.",
-      tech=["ts", "·Web Component", "·SVG"], pushed="26 sep", fresh=True),
+ dict(id="michi", slug="michi", name="Michi", featured=False,
+      desc="Navegador para Windows hecho en Rust y sin barra de pestañas: la página ocupa toda la pantalla.",
+      tech=["rust", "·WebView2"], pushed="16 nov", fresh=True),
+ dict(id="takitho", slug="takitho", name="Takitho", featured=False,
+      desc="Pedidos online para una taquería: carta, checkout, tablero de cocina en vivo y panel de admin. 562 tests.",
+      tech=["react", "ts", "postgres"], pushed="21 oct", fresh=True),
  dict(id="huso", slug="huso", name="Huso", featured=False,
       desc="Agenda pública open source para freelancers y equipos: reservas online, disponibilidad, zonas horarias y emails automáticos.",
       tech=["ts", "·Open source"], pushed="04 sep", fresh=False),
  dict(id="esg", slug="panel-esg", name="Panel ESG para PYMEs", featured=False,
       desc="Energía, residuos y viajes en un solo lugar, con score ESG y recomendaciones accionables.",
       tech=["ts"], pushed="04 sep", fresh=False),
- dict(id="michi", slug="michi", name="Michi", featured=False,
-      desc="Navegador para Windows hecho en Rust y sin barra de pestañas: la página ocupa toda la pantalla.",
-      tech=["rust", "·WebView2"], pushed="13 oct", fresh=True),
 ]
 
 def wrap(s, n):
