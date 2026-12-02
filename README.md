@@ -2,16 +2,16 @@
 
 <a href="https://github.com/kilorito2">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/v3/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/v3/banner-light.svg">
-    <img src="assets/v3/banner-dark.svg" width="960" alt="Luciano Rodríguez López, desarrollador frontend y estudiante de Programación en la UTN Tucumán">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/v7/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/v7/banner-light.svg">
+    <img src="assets/v7/banner-dark.svg" width="960" alt="Luciano Rodríguez López, desarrollador de software y estudiante de Programación en la UTN Tucumán">
   </picture>
 </a>
 
 <br>
 
 <a href="https://luciano-rodriguez.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F0A93A&center=true&vCenter=true&width=760&lines=Interfaces+cuidadas%2C+arquitectura+clara;React+%C2%B7+TypeScript+%C2%B7+Tailwind+CSS;Apps+de+escritorio+con+Electron+y+Rust;Estudiante+de+Programaci%C3%B3n+%C2%B7+UTN+Tucum%C3%A1n" alt="Interfaces cuidadas, arquitectura clara. React, TypeScript, Tailwind CSS. Apps de escritorio con Electron y Rust.">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=F0A93A&center=true&vCenter=true&width=760&lines=Rust+Sonar%3A+4%2C8+MB+de+RAM+vs+275+MB;Apps+de+escritorio+en+Rust+y+Electron;React+%C2%B7+TypeScript+%C2%B7+Tailwind+CSS;Estudiante+de+Programaci%C3%B3n+%C2%B7+UTN+Tucum%C3%A1n" alt="Interfaces cuidadas, arquitectura clara. React, TypeScript, Tailwind CSS. Apps de escritorio con Electron y Rust.">
 </a>
 
 </div>
@@ -28,7 +28,7 @@
   </picture>
 </p>
 
-Me interesa construir productos completos: interfaces cuidadas, arquitectura clara y detalles de interacción bien resueltos. Mis proyectos van desde aplicaciones de escritorio y plataformas web hasta landings con animación y 3D.
+Hago apps de escritorio para Windows y aplicaciones web completas. Mi proyecto principal, [Rust Sonar](https://github.com/kilorito2/rust-sonar), es un mezclador de audio que en segundo plano usa **4,8 MB de RAM**; SteelSeries GG, la app comercial en la que se inspira, usa 275 MB en la misma PC ([benchmark](https://github.com/kilorito2/rust-sonar#benchmark-vs-steelseries-gg)).
 
 ---
 
@@ -49,21 +49,18 @@ Me interesa construir productos completos: interfaces cuidadas, arquitectura cla
 ## `PS> proyectos`
 
 <p align="center">
-  <a href="https://github.com/kilorito2/sakana-desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v6/cards/sakana-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v6/cards/sakana-light.svg"><img src="assets/v6/cards/sakana-dark.svg" width="100%" alt="Sakana Desktop: clon de escritorio de Sakana AI Chat con una capa de proveedores de IA agnóstica. Electron, React, TypeScript, Tailwind CSS"></picture></a>
+  <a href="https://github.com/kilorito2/rust-sonar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v7/cards/rust-sonar-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v7/cards/rust-sonar-light.svg"><img src="assets/v7/cards/rust-sonar-dark.svg" width="960" alt="Rust Sonar: mezclador de audio por canales para Windows. En segundo plano usa 4,8 MB de RAM; SteelSeries GG, 275 MB en la misma PC."></picture></a>
 </p>
-
 <p align="center">
-  <a href="https://github.com/kilorito2/mirra-remote"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v6/cards/mirra-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v6/cards/mirra-light.svg"><img src="assets/v6/cards/mirra-dark.svg" width="100%" alt="Mirra: mirá y controlá tu PC con Windows desde el navegador del celular. Electron, TypeScript, Node.js, WebRTC"></picture></a>
+  <a href="https://github.com/kilorito2/mirra-remote"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v7/cards/mirra-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v7/cards/mirra-light.svg"><img src="assets/v7/cards/mirra-dark.svg" width="960" alt="Mirra: mirá y controlá tu PC con Windows desde el navegador del celular, por WiFi y con WebRTC."></picture></a>
 </p>
-
 <p align="center">
-  <a href="https://github.com/kilorito2/michi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v6/cards/michi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v6/cards/michi-light.svg"><img src="assets/v6/cards/michi-dark.svg" width="49%" alt="Michi: navegador para Windows hecho en Rust y sin barra de pestañas. Rust, WebView2"></picture></a>
-  <a href="https://github.com/kilorito2/reversefolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v6/cards/reversefolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v6/cards/reversefolio-light.svg"><img src="assets/v6/cards/reversefolio-dark.svg" width="49%" alt="ReverseFolio: plataforma y widget para portfolios de devs. TypeScript, Web Component, SVG"></picture></a>
+  <a href="https://github.com/kilorito2/michi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v7/cards/michi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v7/cards/michi-light.svg"><img src="assets/v7/cards/michi-dark.svg" width="472" alt="Michi: navegador para Windows hecho en Rust y sin barra de pestañas."></picture></a>
+  <a href="https://github.com/kilorito2/takitho"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v7/cards/takitho-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v7/cards/takitho-light.svg"><img src="assets/v7/cards/takitho-dark.svg" width="472" alt="Takitho: pedidos online para una taquería, con tablero de cocina en vivo y panel de admin. 562 tests."></picture></a>
 </p>
-
 <p align="center">
-  <a href="https://github.com/kilorito2/Open-source-scheduling-SaaS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v6/cards/huso-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v6/cards/huso-light.svg"><img src="assets/v6/cards/huso-dark.svg" width="49%" alt="Huso: agenda pública open source para freelancers y equipos. TypeScript"></picture></a>
-  <a href="https://github.com/kilorito2/Climate-ESG-productivity-dashboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v6/cards/esg-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v6/cards/esg-light.svg"><img src="assets/v6/cards/esg-dark.svg" width="49%" alt="Panel ESG para PYMEs: energía, residuos y viajes con score ESG. TypeScript"></picture></a>
+  <a href="https://github.com/kilorito2/Open-source-scheduling-SaaS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v7/cards/huso-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v7/cards/huso-light.svg"><img src="assets/v7/cards/huso-dark.svg" width="472" alt="Huso: agenda pública open source para freelancers y equipos."></picture></a>
+  <a href="https://github.com/kilorito2/Climate-ESG-productivity-dashboard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/v7/cards/esg-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/v7/cards/esg-light.svg"><img src="assets/v7/cards/esg-dark.svg" width="472" alt="Panel ESG para PYMEs: energía, residuos y viajes con score ESG."></picture></a>
 </p>
 
 <details>
@@ -76,7 +73,6 @@ Me interesa construir productos completos: interfaces cuidadas, arquitectura cla
 | --- | --- | --- |
 | [**Terra**](https://github.com/kilorito2/Terra) | Landing inmersiva sobre cambio climático, con video de fondo y efecto liquid glass. | `React · TypeScript · Tailwind v4` |
 | [**Vex**](https://github.com/kilorito2/Vex) | Landing sobre exploración y conservación del océano profundo. | `React · TypeScript · Vite` |
-| [**Loam**](https://github.com/kilorito2/loam) | Landing editorial experimental con scroll suave y animaciones. | `Next.js · GSAP · Lenis` |
 | [**Altitude**](https://github.com/kilorito2/altitude-landing) | Landing de inteligencia de datos orbitales. | `Vite · CSS` |
 | [**Velmont Grand Hotel**](https://github.com/kilorito2/velmont-grand-hotel) | Landing de hotel de lujo en HTML, CSS y JavaScript. | `HTML · CSS · JS` |
 | [**Lanitas Tejidas**](https://github.com/kilorito2/Lanitas-Tejidas) | Landing de un emprendimiento de tejidos a crochet. | `React · Vite · Tailwind` |
@@ -85,7 +81,8 @@ Me interesa construir productos completos: interfaces cuidadas, arquitectura cla
 
 | Proyecto | Descripción | Tecnologías |
 | --- | --- | --- |
-| [**Simulador de proyectiles**](https://simulador-de-trayectoria-de-proyect.vercel.app) | Simulador web de la trayectoria de proyectiles. | `TypeScript · Vite` |
+| [**ProjSim**](https://github.com/kilorito2/Simulador-de-trayectoria-de-proyectiles) | Calculadora de tiro y simulador educativo de trayectorias ([demo](https://simulador-de-trayectoria-de-proyect.vercel.app)). | `React · TypeScript · PWA` |
+| [**Sakana Desktop**](https://github.com/kilorito2/sakana-desktop) | Cliente de escritorio no oficial para los modelos de Sakana AI, con modo agente y navegador integrado. | `Electron · React · TypeScript` |
 | [**KioMusic**](https://github.com/kilorito2/kiomusic-discord-bot) | Bot de música para Discord con filtros de audio, playlists y panel web. | `Node.js · Discord` |
 
 </details>
